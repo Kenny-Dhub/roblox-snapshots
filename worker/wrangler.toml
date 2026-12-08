@@ -1,0 +1,21 @@
+name = "roblox-snapshots-cron"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Scheduled only: no workers.dev URL, no routes.
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["17 * * * *"]
+
+[vars]
+REPO = "Kenny-Dhub/roblox-snapshots"
+WORKFLOW = "snapshot.yml"
+REF = "main"
+
+[observability]
+enabled = true
+
+# Secret (not in this file): GITHUB_TOKEN, a fine-grained token limited to this repository
+# with "Actions: Read and write". Set it with: npx wrangler secret put GITHUB_TOKEN
