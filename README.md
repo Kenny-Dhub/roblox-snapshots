@@ -33,5 +33,6 @@ GitHub does not run hourly schedules reliably: in late November and December 202
 
 - Do not add games to `data/tracked.txt` by hand: the list is driven by the charts, and a hand-picked ID would show which games are being pursued. Games that need extra tracking are snapshotted in the ops repository.
 - `SKILLS_READ_TOKEN` is a fine-grained PAT limited to read-only Contents on the skills repository. Renew it before it expires, or every run fails at checkout.
+- The hourly trigger is the Cloudflare Worker in `worker/` (`roblox-snapshots-cron`, cron `17 * * * *`), which calls `workflow_dispatch`. Its secret `GITHUB_TOKEN` is a fine-grained PAT named `roblox-snapshots-cron`, limited to this repository with Actions read and write, **expiring 2027-12-08**. Renew it before then and run `npx wrangler secret put GITHUB_TOKEN` in `worker/`; a 401 in the Worker's logs means it expired.
 - GitHub disables scheduled workflows after 60 days without repository activity. The hourly commits should count as activity; if the workflow ever shows as disabled, re-enable it under Actions.
 - The history grows by roughly 1–1.5 MB per day. Archive a year at a time if the repository gets large.
