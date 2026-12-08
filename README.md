@@ -6,7 +6,7 @@ Everything here comes from Roblox's public, unauthenticated endpoints (current p
 
 ## What runs
 
-`.github/workflows/snapshot.yml`, every hour at :17 UTC (and on manual dispatch):
+`.github/workflows/snapshot.yml`, dispatched every hour at :17 UTC by the Cloudflare Worker in `worker/` (verified 2026-12-08), with GitHub's own schedule every 6 hours at :47 as a fallback:
 
 1. `discover`: read Roblox chart sorts (Top Trending, Up and Coming, ...) for candidate universe IDs.
 2. `scripts/select_ids.py`: chart IDs plus previously tracked IDs, minus `data/exclude.txt`, keeping only games created within the last 60 days. A game seen for the first time gets one snapshot; if it turns out to be older, it drops out. Games the API has reported missing (deleted or moderated) in 3 runs since their last full snapshot drop out too.
