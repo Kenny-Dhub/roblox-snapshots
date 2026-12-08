@@ -9,7 +9,7 @@ Everything here comes from Roblox's public, unauthenticated endpoints (current p
 `.github/workflows/snapshot.yml`, every hour at :17 UTC (and on manual dispatch):
 
 1. `discover`: read Roblox chart sorts (Top Trending, Up and Coming, ...) for candidate universe IDs.
-2. `scripts/select_ids.py`: chart IDs plus previously tracked IDs, minus `data/exclude.txt`, keeping only games created within the last 60 days. A game seen for the first time gets one snapshot; if it turns out to be older, it drops out.
+2. `scripts/select_ids.py`: chart IDs plus previously tracked IDs, minus `data/exclude.txt`, keeping only games created within the last 60 days. A game seen for the first time gets one snapshot; if it turns out to be older, it drops out. Games the API has reported missing (deleted or moderated) in 3 runs since their last full snapshot drop out too.
 3. `snapshot`: append one row per tracked game to `data/history/<universeId>.jsonl`.
 4. Commit and push the changes under `data/` (only the paths in the table below).
 
@@ -26,6 +26,8 @@ The scripts come from the private skills repository (`my-roblox-game-discovery`)
 | `data/errors/YYYY-MM.jsonl` | Failed requests; failures are never written as zeros |
 
 All times are UTC. Missing hours are gaps, not zeros, and cannot be backfilled later.
+
+GitHub does not run hourly schedules reliably: in late November and December 2026 the workflow ran 1–3 times a day, not 24. Treat the history as a few snapshots a day.
 
 ## Maintenance
 

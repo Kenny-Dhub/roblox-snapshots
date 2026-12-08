@@ -43,7 +43,7 @@ jobs:
             : > "$RUNNER_TEMP/chart-ids.txt"
           fi
           python3 scripts/select_ids.py --chart-ids "$RUNNER_TEMP/chart-ids.txt" \
-            --tracked data/tracked.txt --exclude data/exclude.txt --history-dir data/history
+            --tracked data/tracked.txt --exclude data/exclude.txt --history-dir data/history --errors-dir data/errors
           python3 "$S" snapshot --history-dir data/history --universe-file data/tracked.txt \
             --errors-out "data/errors/$month.jsonl"
 
