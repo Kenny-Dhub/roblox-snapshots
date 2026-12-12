@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T07:17:26Z",
+  "generated_at": "2026-12-12T08:17:18Z",
   "source": "explore",
   "source_verified": false,
-  "count": 327,
+  "count": 330,
   "candidates": [
     {
       "universe_id": "383310974",
@@ -12,17 +12,17 @@
         {
           "source": "explore:top-trending",
           "rank": 1,
-          "playing": 422545
+          "playing": 442001
         },
         {
           "source": "explore:top-playing-now",
           "rank": 3,
-          "playing": 412082
+          "playing": 442001
         },
         {
           "source": "explore:top-revisited",
           "rank": 10,
-          "playing": 412082
+          "playing": 442001
         }
       ]
     },
@@ -34,44 +34,17 @@
         {
           "source": "explore:top-trending",
           "rank": 2,
-          "playing": 234879
+          "playing": 241662
         },
         {
           "source": "explore:up-and-coming",
           "rank": 8,
-          "playing": 234879
+          "playing": 241550
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 6,
-          "playing": 234879
-        }
-      ]
-    },
-    {
-      "universe_id": "10776816185",
-      "name": "Road to Area 51",
-      "root_place_id": "115862955981341",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 3,
-          "playing": 89738
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 1,
-          "playing": 89738
-        },
-        {
-          "source": "explore:top-playing-now",
-          "rank": 13,
-          "playing": 89738
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 8,
-          "playing": 89992
+          "rank": 7,
+          "playing": 241662
         }
       ]
     },
@@ -82,13 +55,40 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 4,
-          "playing": 510965
+          "rank": 3,
+          "playing": 520358
         },
         {
           "source": "explore:top-playing-now",
           "rank": 2,
-          "playing": 509348
+          "playing": 520358
+        }
+      ]
+    },
+    {
+      "universe_id": "10776816185",
+      "name": "Road to Area 51",
+      "root_place_id": "115862955981341",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 4,
+          "playing": 86464
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 1,
+          "playing": 86388
+        },
+        {
+          "source": "explore:top-playing-now",
+          "rank": 16,
+          "playing": 86388
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 8,
+          "playing": 86464
         }
       ]
     },
@@ -100,17 +100,17 @@
         {
           "source": "explore:top-trending",
           "rank": 5,
-          "playing": 41162
+          "playing": 45163
         },
         {
           "source": "explore:up-and-coming",
           "rank": 2,
-          "playing": 41162
+          "playing": 45163
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 34,
-          "playing": 41162
+          "rank": 32,
+          "playing": 45163
         }
       ]
     },
@@ -122,17 +122,17 @@
         {
           "source": "explore:top-trending",
           "rank": 6,
-          "playing": 28908
+          "playing": 31994
         },
         {
           "source": "explore:up-and-coming",
           "rank": 4,
-          "playing": 28676
+          "playing": 31994
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 48,
-          "playing": 28908
+          "rank": 45,
+          "playing": 31994
         }
       ]
     },
@@ -144,7 +144,7 @@
         {
           "source": "explore:top-trending",
           "rank": 7,
-          "playing": 12691
+          "playing": 11176
         }
       ]
     },
@@ -156,12 +156,12 @@
         {
           "source": "explore:top-trending",
           "rank": 8,
-          "playing": 11022
+          "playing": 11121
         },
         {
           "source": "explore:up-and-coming",
           "rank": 9,
-          "playing": 11022
+          "playing": 11121
         }
       ]
     },
@@ -173,39 +173,17 @@
         {
           "source": "explore:top-trending",
           "rank": 9,
-          "playing": 35517
+          "playing": 35977
         },
         {
           "source": "explore:up-and-coming",
           "rank": 25,
-          "playing": 35517
+          "playing": 35987
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 40,
-          "playing": 35517
-        }
-      ]
-    },
-    {
-      "universe_id": "10776720353",
-      "name": "DONT SLIP",
-      "root_place_id": "128907779901494",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 10,
-          "playing": 13246
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 3,
-          "playing": 13246
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 10,
-          "playing": 12991
+          "rank": 42,
+          "playing": 35987
         }
       ]
     },
@@ -216,18 +194,40 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 11,
-          "playing": 28506
+          "rank": 10,
+          "playing": 29988
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 49,
-          "playing": 28506
+          "rank": 47,
+          "playing": 29988
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 67,
-          "playing": 28506
+          "playing": 29988
+        }
+      ]
+    },
+    {
+      "universe_id": "10776720353",
+      "name": "DONT SLIP",
+      "root_place_id": "128907779901494",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 11,
+          "playing": 12943
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 3,
+          "playing": 12943
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 10,
+          "playing": 12943
         }
       ]
     },
@@ -239,17 +239,17 @@
         {
           "source": "explore:top-trending",
           "rank": 12,
-          "playing": 14318
+          "playing": 14155
         },
         {
           "source": "explore:up-and-coming",
           "rank": 45,
-          "playing": 14463
+          "playing": 14155
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 31,
-          "playing": 14318
+          "playing": 14302
         }
       ]
     },
@@ -261,12 +261,12 @@
         {
           "source": "explore:top-trending",
           "rank": 13,
-          "playing": 12750
+          "playing": 13724
         },
         {
           "source": "explore:up-and-coming",
           "rank": 10,
-          "playing": 12750
+          "playing": 13724
         }
       ]
     },
@@ -278,44 +278,17 @@
         {
           "source": "explore:top-trending",
           "rank": 14,
-          "playing": 22982
+          "playing": 24380
         },
         {
           "source": "explore:up-and-coming",
           "rank": 13,
-          "playing": 22982
+          "playing": 24380
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 66,
-          "playing": 22982
-        }
-      ]
-    },
-    {
-      "universe_id": "10777508357",
-      "name": "Survive the Liminal Train",
-      "root_place_id": "111362636621019",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 15,
-          "playing": 19951
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 12,
-          "playing": 19951
-        },
-        {
-          "source": "explore:top-playing-now",
-          "rank": 73,
-          "playing": 20058
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 34,
-          "playing": 19951
+          "rank": 59,
+          "playing": 24380
         }
       ]
     },
@@ -326,35 +299,45 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 16,
-          "playing": 82665
+          "rank": 15,
+          "playing": 85703
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 23,
-          "playing": 83029
+          "rank": 24,
+          "playing": 85703
         },
         {
           "source": "explore:top-playing-now",
           "rank": 18,
-          "playing": 82665
+          "playing": 85714
         }
       ]
     },
     {
-      "universe_id": "9885372266",
-      "name": "Unseen Liminality",
-      "root_place_id": "82797688803922",
+      "universe_id": "10777508357",
+      "name": "Survive the Liminal Train",
+      "root_place_id": "111362636621019",
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 17,
-          "playing": 5981
+          "rank": 16,
+          "playing": 18696
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 12,
+          "playing": 18763
+        },
+        {
+          "source": "explore:top-playing-now",
+          "rank": 81,
+          "playing": 18763
         },
         {
           "source": "explore:fun-with-friends",
-          "rank": 41,
-          "playing": 5981
+          "rank": 34,
+          "playing": 18696
         }
       ]
     },
@@ -365,13 +348,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 18,
-          "playing": 11023
+          "rank": 17,
+          "playing": 10517
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 1,
-          "playing": 11023
+          "playing": 10517
         }
       ]
     },
@@ -382,13 +365,25 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 19,
-          "playing": 4513
+          "rank": 18,
+          "playing": 4332
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 85,
-          "playing": 4513
+          "playing": 4332
+        }
+      ]
+    },
+    {
+      "universe_id": "10773741560",
+      "name": "The Survival Games  [BETA]",
+      "root_place_id": "72106829458460",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 19,
+          "playing": 2158
         }
       ]
     },
@@ -400,34 +395,22 @@
         {
           "source": "explore:top-trending",
           "rank": 20,
-          "playing": 22683
+          "playing": 24333
         },
         {
           "source": "explore:up-and-coming",
           "rank": 17,
-          "playing": 22583
+          "playing": 24048
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 67,
-          "playing": 22683
+          "rank": 60,
+          "playing": 24333
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 9,
-          "playing": 22583
-        }
-      ]
-    },
-    {
-      "universe_id": "10773741560",
-      "name": "The Survival Games  [BETA]",
-      "root_place_id": "72106829458460",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 21,
-          "playing": 2507
+          "playing": 24333
         }
       ]
     },
@@ -438,8 +421,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 22,
-          "playing": 11732
+          "rank": 21,
+          "playing": 11762
         }
       ]
     },
@@ -450,23 +433,23 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 23,
-          "playing": 19259
+          "rank": 22,
+          "playing": 19793
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 5,
-          "playing": 19259
+          "rank": 6,
+          "playing": 19793
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 74,
-          "playing": 19259
+          "rank": 72,
+          "playing": 19793
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 51,
-          "playing": 19259
+          "playing": 19793
         }
       ]
     },
@@ -477,18 +460,18 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 24,
-          "playing": 3977
+          "rank": 23,
+          "playing": 3896
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 32,
-          "playing": 3942
+          "rank": 35,
+          "playing": 3896
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 66,
-          "playing": 3977
+          "playing": 3898
         }
       ]
     },
@@ -499,13 +482,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 25,
-          "playing": 17045
-        },
-        {
-          "source": "explore:top-playing-now",
-          "rank": 89,
-          "playing": 17045
+          "rank": 24,
+          "playing": 15620
         }
       ]
     },
@@ -516,13 +494,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 26,
-          "playing": 8242
+          "rank": 25,
+          "playing": 8596
         },
         {
           "source": "explore:up-and-coming",
           "rank": 19,
-          "playing": 8277
+          "playing": 8575
         }
       ]
     },
@@ -533,8 +511,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 27,
-          "playing": 5555
+          "rank": 26,
+          "playing": 5463
         }
       ]
     },
@@ -545,13 +523,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 28,
-          "playing": 42553
+          "rank": 27,
+          "playing": 44198
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 33,
-          "playing": 42827
+          "rank": 34,
+          "playing": 44102
         }
       ]
     },
@@ -562,13 +540,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 29,
-          "playing": 3946
+          "rank": 28,
+          "playing": 3806
         },
         {
           "source": "explore:up-and-coming",
           "rank": 55,
-          "playing": 3946
+          "playing": 3806
         }
       ]
     },
@@ -579,13 +557,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 30,
-          "playing": 17921
+          "rank": 29,
+          "playing": 18221
         },
         {
           "source": "explore:top-playing-now",
           "rank": 85,
-          "playing": 17921
+          "playing": 18221
         }
       ]
     },
@@ -596,13 +574,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 31,
-          "playing": 2289
+          "rank": 30,
+          "playing": 2226
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 92,
-          "playing": 2289
+          "playing": 2226
         }
       ]
     },
@@ -613,18 +591,18 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 32,
-          "playing": 25108
+          "rank": 31,
+          "playing": 24797
         },
         {
           "source": "explore:up-and-coming",
           "rank": 22,
-          "playing": 25108
+          "playing": 24797
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 53,
-          "playing": 25108
+          "rank": 56,
+          "playing": 24830
         }
       ]
     },
@@ -635,13 +613,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 33,
-          "playing": 9714
+          "rank": 32,
+          "playing": 9918
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 6,
-          "playing": 9589
+          "rank": 5,
+          "playing": 9918
         }
       ]
     },
@@ -652,13 +630,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 34,
-          "playing": 2319
+          "rank": 33,
+          "playing": 2382
         },
         {
           "source": "explore:up-and-coming",
           "rank": 7,
-          "playing": 2324
+          "playing": 2317
         }
       ]
     },
@@ -669,47 +647,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 35,
-          "playing": 1730
+          "rank": 34,
+          "playing": 1364
         },
         {
           "source": "explore:up-and-coming",
           "rank": 18,
-          "playing": 1730
-        }
-      ]
-    },
-    {
-      "universe_id": "10712893823",
-      "name": "🎴RENPŌ [Alpha]",
-      "root_place_id": "128197406771552",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 36,
-          "playing": 6809
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 42,
-          "playing": 6867
-        }
-      ]
-    },
-    {
-      "universe_id": "10776955857",
-      "name": "[STOCKFISH] Chess Battlegrounds",
-      "root_place_id": "99178169007202",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 37,
-          "playing": 1941
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 37,
-          "playing": 1941
+          "playing": 1364
         }
       ]
     },
@@ -720,13 +664,69 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 38,
-          "playing": 9631
+          "rank": 35,
+          "playing": 10007
         },
         {
           "source": "explore:up-and-coming",
           "rank": 53,
-          "playing": 9631
+          "playing": 9861
+        }
+      ]
+    },
+    {
+      "universe_id": "10776955857",
+      "name": "[STOCKFISH] Chess Battlegrounds",
+      "root_place_id": "99178169007202",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 36,
+          "playing": 1866
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 39,
+          "playing": 1866
+        }
+      ]
+    },
+    {
+      "universe_id": "10712893823",
+      "name": "🎴RENPŌ [Alpha]",
+      "root_place_id": "128197406771552",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 37,
+          "playing": 6217
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 42,
+          "playing": 6217
+        }
+      ]
+    },
+    {
+      "universe_id": "10778616322",
+      "name": "Skip School!",
+      "root_place_id": "80093199878276",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 38,
+          "playing": 3854
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 32,
+          "playing": 3890
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 43,
+          "playing": 3854
         }
       ]
     },
@@ -738,12 +738,12 @@
         {
           "source": "explore:top-trending",
           "rank": 39,
-          "playing": 3045
+          "playing": 2483
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 29,
-          "playing": 3045
+          "playing": 2483
         }
       ]
     },
@@ -755,90 +755,12 @@
         {
           "source": "explore:top-trending",
           "rank": 40,
-          "playing": 2078
+          "playing": 1851
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 28,
-          "playing": 2078
-        }
-      ]
-    },
-    {
-      "universe_id": "10777397124",
-      "name": "Dig the Desert!",
-      "root_place_id": "97355502968762",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 41,
-          "playing": 4254
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 30,
-          "playing": 4254
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 35,
-          "playing": 4262
-        }
-      ]
-    },
-    {
-      "universe_id": "10778616322",
-      "name": "Skip School!",
-      "root_place_id": "80093199878276",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 42,
-          "playing": 3642
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 33,
-          "playing": 3642
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 43,
-          "playing": 3615
-        }
-      ]
-    },
-    {
-      "universe_id": "10775473753",
-      "name": "SQUARE UP",
-      "root_place_id": "131553473495083",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 43,
-          "playing": 4573
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 36,
-          "playing": 4573
-        }
-      ]
-    },
-    {
-      "universe_id": "10777373795",
-      "name": "Type Any Superpower!",
-      "root_place_id": "124995436231494",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 44,
-          "playing": 2883
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 73,
-          "playing": 2913
+          "rank": 31,
+          "playing": 1851
         }
       ]
     },
@@ -849,25 +771,52 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 45,
-          "playing": 2061
+          "rank": 41,
+          "playing": 1866
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 29,
-          "playing": 2092
+          "rank": 27,
+          "playing": 1871
         }
       ]
     },
     {
-      "universe_id": "9297902951",
-      "name": "Mulberry County [V.2. RELEASE]",
-      "root_place_id": "104767169570582",
+      "universe_id": "10777373795",
+      "name": "Type Any Superpower!",
+      "root_place_id": "124995436231494",
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 46,
-          "playing": 3184
+          "rank": 42,
+          "playing": 2596
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 73,
+          "playing": 2596
+        }
+      ]
+    },
+    {
+      "universe_id": "10777397124",
+      "name": "Dig the Desert!",
+      "root_place_id": "97355502968762",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 43,
+          "playing": 3676
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 30,
+          "playing": 3684
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 35,
+          "playing": 3684
         }
       ]
     },
@@ -878,35 +827,35 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 47,
-          "playing": 18739
+          "rank": 44,
+          "playing": 20339
         },
         {
           "source": "explore:up-and-coming",
           "rank": 77,
-          "playing": 18739
+          "playing": 20339
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 77,
-          "playing": 18739
+          "rank": 71,
+          "playing": 20339
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 87,
-          "playing": 18601
+          "playing": 20339
         }
       ]
     },
     {
-      "universe_id": "10768266283",
-      "name": "[⌛6 DAYS!] Fearless Contract ",
-      "root_place_id": "126053292546368",
+      "universe_id": "9297902951",
+      "name": "Mulberry County [V.2. RELEASE]",
+      "root_place_id": "104767169570582",
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 48,
-          "playing": 2530
+          "rank": 45,
+          "playing": 2667
         }
       ]
     },
@@ -917,18 +866,30 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 49,
-          "playing": 3513
+          "rank": 46,
+          "playing": 2923
         },
         {
           "source": "explore:up-and-coming",
           "rank": 11,
-          "playing": 3531
+          "playing": 2953
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 40,
-          "playing": 3531
+          "playing": 2953
+        }
+      ]
+    },
+    {
+      "universe_id": "10768266283",
+      "name": "[⌛6 DAYS!] Fearless Contract ",
+      "root_place_id": "126053292546368",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 47,
+          "playing": 2682
         }
       ]
     },
@@ -939,13 +900,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 50,
-          "playing": 8425
+          "rank": 48,
+          "playing": 9698
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 27,
-          "playing": 8329
+          "rank": 28,
+          "playing": 9698
         }
       ]
     },
@@ -956,8 +917,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 51,
-          "playing": 6021
+          "rank": 49,
+          "playing": 6528
         }
       ]
     },
@@ -968,13 +929,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 52,
-          "playing": 2829
+          "rank": 50,
+          "playing": 2818
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 39,
-          "playing": 2798
+          "rank": 43,
+          "playing": 2818
         }
       ]
     },
@@ -985,8 +946,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 53,
-          "playing": 2601
+          "rank": 51,
+          "playing": 2568
         }
       ]
     },
@@ -997,13 +958,30 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 54,
-          "playing": 4950
+          "rank": 52,
+          "playing": 5664
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 20,
-          "playing": 4950
+          "rank": 21,
+          "playing": 5664
+        }
+      ]
+    },
+    {
+      "universe_id": "10777600356",
+      "name": "Rideout Gang [SCOOTERS]",
+      "root_place_id": "119615142294173",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 53,
+          "playing": 8929
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 76,
+          "playing": 8929
         }
       ]
     },
@@ -1014,13 +992,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 55,
-          "playing": 11977
+          "rank": 54,
+          "playing": 13347
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 69,
-          "playing": 11977
+          "rank": 72,
+          "playing": 13254
         }
       ]
     },
@@ -1031,18 +1009,18 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 56,
-          "playing": 23526
+          "rank": 55,
+          "playing": 24783
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 36,
-          "playing": 23327
+          "rank": 34,
+          "playing": 24783
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 64,
-          "playing": 23526
+          "rank": 57,
+          "playing": 24783
         }
       ]
     },
@@ -1053,13 +1031,25 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 57,
-          "playing": 6878
+          "rank": 56,
+          "playing": 7606
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 47,
-          "playing": 6878
+          "rank": 46,
+          "playing": 7663
+        }
+      ]
+    },
+    {
+      "universe_id": "10773700329",
+      "name": "Make Cards! [Set 2]",
+      "root_place_id": "117149220371069",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 57,
+          "playing": 5677
         }
       ]
     },
@@ -1071,24 +1061,36 @@
         {
           "source": "explore:top-trending",
           "rank": 58,
-          "playing": 3295
+          "playing": 3565
         }
       ]
     },
     {
-      "universe_id": "10777600356",
-      "name": "Rideout Gang [SCOOTERS]",
-      "root_place_id": "119615142294173",
+      "universe_id": "10272451142",
+      "name": "[❄️] Rush | Highway Racing (BETA)",
+      "root_place_id": "126449877295308",
       "sources": [
         {
           "source": "explore:top-trending",
           "rank": 59,
-          "playing": 8005
+          "playing": 1252
+        }
+      ]
+    },
+    {
+      "universe_id": "10778312932",
+      "name": "Real Plane Damage [CRASH PHYSICS]",
+      "root_place_id": "91523653293303",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 60,
+          "playing": 16211
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 81,
-          "playing": 8005
+          "rank": 16,
+          "playing": 16170
         }
       ]
     },
@@ -1099,25 +1101,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 60,
-          "playing": 621
+          "rank": 61,
+          "playing": 520
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 34,
-          "playing": 621
-        }
-      ]
-    },
-    {
-      "universe_id": "10773700329",
-      "name": "Make Cards! [Set 2]",
-      "root_place_id": "117149220371069",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 61,
-          "playing": 5292
+          "rank": 37,
+          "playing": 529
         }
       ]
     },
@@ -1129,19 +1119,7 @@
         {
           "source": "explore:top-trending",
           "rank": 62,
-          "playing": 3549
-        }
-      ]
-    },
-    {
-      "universe_id": "10272451142",
-      "name": "[❄️] Rush | Highway Racing (BETA)",
-      "root_place_id": "126449877295308",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 63,
-          "playing": 1181
+          "playing": 3348
         }
       ]
     },
@@ -1152,8 +1130,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 64,
-          "playing": 675
+          "rank": 63,
+          "playing": 612
         }
       ]
     },
@@ -1164,8 +1142,25 @@
       "sources": [
         {
           "source": "explore:top-trending",
+          "rank": 64,
+          "playing": 428
+        }
+      ]
+    },
+    {
+      "universe_id": "10773908300",
+      "name": "[⛳] Golf For Animals",
+      "root_place_id": "83797409483112",
+      "sources": [
+        {
+          "source": "explore:top-trending",
           "rank": 65,
-          "playing": 669
+          "playing": 2784
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 56,
+          "playing": 2784
         }
       ]
     },
@@ -1177,53 +1172,7 @@
         {
           "source": "explore:top-trending",
           "rank": 66,
-          "playing": 1278
-        }
-      ]
-    },
-    {
-      "universe_id": "10773207222",
-      "name": "[X2 WEEK] Fallujah, Iraq 2028",
-      "root_place_id": "102766198473796",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 67,
-          "playing": 849
-        }
-      ]
-    },
-    {
-      "universe_id": "10773908300",
-      "name": "[⛳] Golf For Animals",
-      "root_place_id": "83797409483112",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 68,
-          "playing": 3071
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 56,
-          "playing": 3071
-        }
-      ]
-    },
-    {
-      "universe_id": "7488190691",
-      "name": "[🧊⏳] Universal Tower Defense Z",
-      "root_place_id": "133410800847665",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 69,
-          "playing": 5267
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 7,
-          "playing": 5239
+          "playing": 923
         }
       ]
     },
@@ -1234,13 +1183,25 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 70,
-          "playing": 8867
+          "rank": 67,
+          "playing": 10188
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 35,
-          "playing": 8867
+          "rank": 33,
+          "playing": 10188
+        }
+      ]
+    },
+    {
+      "universe_id": "10773207222",
+      "name": "[X2 WEEK] Fallujah, Iraq 2028",
+      "root_place_id": "102766198473796",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 68,
+          "playing": 750
         }
       ]
     },
@@ -1251,20 +1212,25 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 71,
-          "playing": 12158
+          "rank": 69,
+          "playing": 12544
         }
       ]
     },
     {
-      "universe_id": "10768534108",
-      "name": "[🎄] Snake 🐍",
-      "root_place_id": "139358064846822",
+      "universe_id": "7488190691",
+      "name": "[🧊⏳] Universal Tower Defense Z",
+      "root_place_id": "133410800847665",
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 72,
-          "playing": 4677
+          "rank": 70,
+          "playing": 5136
+        },
+        {
+          "source": "explore:top-revisited",
+          "rank": 7,
+          "playing": 5136
         }
       ]
     },
@@ -1275,25 +1241,69 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 73,
-          "playing": 8456
+          "rank": 71,
+          "playing": 8438
         },
         {
           "source": "explore:top-revisited",
           "rank": 4,
-          "playing": 8456
+          "playing": 8438
         }
       ]
     },
     {
-      "universe_id": "8498377151",
-      "name": "[DEADLY] Voxel Gun",
-      "root_place_id": "107950040366711",
+      "universe_id": "10778323879",
+      "name": "Mx Life",
+      "root_place_id": "101488705399505",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 72,
+          "playing": 4241
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 66,
+          "playing": 4241
+        }
+      ]
+    },
+    {
+      "universe_id": "10773801168",
+      "name": "[🔱TITANS] Cast For Sea Monsters!",
+      "root_place_id": "92217196997060",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 73,
+          "playing": 8006
+        }
+      ]
+    },
+    {
+      "universe_id": "10780095983",
+      "name": "Horror One Block [GUNS]",
+      "root_place_id": "83267598392288",
       "sources": [
         {
           "source": "explore:top-trending",
           "rank": 74,
-          "playing": 798
+          "playing": 18190
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 54,
+          "playing": 18116
+        },
+        {
+          "source": "explore:top-playing-now",
+          "rank": 86,
+          "playing": 18116
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 19,
+          "playing": 18116
         }
       ]
     },
@@ -1305,85 +1315,12 @@
         {
           "source": "explore:top-trending",
           "rank": 75,
-          "playing": 2212
+          "playing": 2306
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 84,
-          "playing": 2212
-        }
-      ]
-    },
-    {
-      "universe_id": "10773801168",
-      "name": "[🔱TITANS] Cast For Sea Monsters!",
-      "root_place_id": "92217196997060",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 76,
-          "playing": 7976
-        }
-      ]
-    },
-    {
-      "universe_id": "10778323879",
-      "name": "Mx Life",
-      "root_place_id": "101488705399505",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 77,
-          "playing": 4196
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 66,
-          "playing": 4121
-        }
-      ]
-    },
-    {
-      "universe_id": "10777560701",
-      "name": "+1 Sandevistan speedster",
-      "root_place_id": "137400595177746",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 78,
-          "playing": 1949
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 90,
-          "playing": 1949
-        }
-      ]
-    },
-    {
-      "universe_id": "10780095983",
-      "name": "Horror One Block [GUNS]",
-      "root_place_id": "83267598392288",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 79,
-          "playing": 16923
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 54,
-          "playing": 17014
-        },
-        {
-          "source": "explore:top-playing-now",
-          "rank": 91,
-          "playing": 16923
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 19,
-          "playing": 16923
+          "rank": 87,
+          "playing": 2306
         }
       ]
     },
@@ -1394,8 +1331,66 @@
       "sources": [
         {
           "source": "explore:top-trending",
+          "rank": 76,
+          "playing": 5910
+        }
+      ]
+    },
+    {
+      "universe_id": "10777560701",
+      "name": "+1 Sandevistan speedster",
+      "root_place_id": "137400595177746",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 77,
+          "playing": 1848
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 92,
+          "playing": 1848
+        }
+      ]
+    },
+    {
+      "universe_id": "8498377151",
+      "name": "[DEADLY] Voxel Gun",
+      "root_place_id": "107950040366711",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 78,
+          "playing": 533
+        }
+      ]
+    },
+    {
+      "universe_id": "597286316",
+      "name": "A Simple Obby?",
+      "root_place_id": "1523801080",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 79,
+          "playing": 3610
+        }
+      ]
+    },
+    {
+      "universe_id": "10777400233",
+      "name": "DON'T BRAKE",
+      "root_place_id": "139648921332261",
+      "sources": [
+        {
+          "source": "explore:top-trending",
           "rank": 80,
-          "playing": 5977
+          "playing": 9458
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 71,
+          "playing": 9360
         }
       ]
     },
@@ -1407,58 +1402,24 @@
         {
           "source": "explore:top-trending",
           "rank": 81,
-          "playing": 1641
+          "playing": 1536
         }
       ]
     },
     {
-      "universe_id": "10777154054",
-      "name": "[SONO] TELEKINETIC (BETA)",
-      "root_place_id": "114482537587440",
+      "universe_id": "10778498499",
+      "name": "Build a Bike Park",
+      "root_place_id": "86572984511049",
       "sources": [
         {
           "source": "explore:top-trending",
           "rank": 82,
-          "playing": 708
+          "playing": 10583
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 44,
-          "playing": 694
-        }
-      ]
-    },
-    {
-      "universe_id": "10777400233",
-      "name": "DON'T BRAKE",
-      "root_place_id": "139648921332261",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 83,
-          "playing": 8675
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 71,
-          "playing": 8675
-        }
-      ]
-    },
-    {
-      "universe_id": "10778720672",
-      "name": "[🗡️MAJOR UPD] Dead West 1912",
-      "root_place_id": "128412808773439",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 84,
-          "playing": 930
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 57,
-          "playing": 930
+          "rank": 42,
+          "playing": 10405
         }
       ]
     },
@@ -1469,25 +1430,30 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 85,
-          "playing": 7210
+          "rank": 83,
+          "playing": 7689
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 93,
-          "playing": 7191
+          "rank": 90,
+          "playing": 7768
         }
       ]
     },
     {
-      "universe_id": "10774047793",
-      "name": "Make a New Fruit",
-      "root_place_id": "72712072901405",
+      "universe_id": "10777154054",
+      "name": "[SONO] TELEKINETIC (BETA)",
+      "root_place_id": "114482537587440",
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 86,
-          "playing": 3903
+          "rank": 84,
+          "playing": 685
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 47,
+          "playing": 685
         }
       ]
     },
@@ -1498,8 +1464,37 @@
       "sources": [
         {
           "source": "explore:top-trending",
+          "rank": 85,
+          "playing": 7037
+        }
+      ]
+    },
+    {
+      "universe_id": "10778720672",
+      "name": "[🗡️MAJOR UPD] Dead West 1912",
+      "root_place_id": "128412808773439",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 86,
+          "playing": 853
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 58,
+          "playing": 853
+        }
+      ]
+    },
+    {
+      "universe_id": "10774047793",
+      "name": "Make a New Fruit",
+      "root_place_id": "72712072901405",
+      "sources": [
+        {
+          "source": "explore:top-trending",
           "rank": 87,
-          "playing": 5706
+          "playing": 3898
         }
       ]
     },
@@ -1511,12 +1506,24 @@
         {
           "source": "explore:top-trending",
           "rank": 88,
-          "playing": 1875
+          "playing": 1961
         },
         {
           "source": "explore:up-and-coming",
           "rank": 60,
-          "playing": 1875
+          "playing": 1961
+        }
+      ]
+    },
+    {
+      "universe_id": "10771803549",
+      "name": "Start A Cheese Farm",
+      "root_place_id": "91005781561061",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 89,
+          "playing": 3521
         }
       ]
     },
@@ -1527,13 +1534,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 89,
-          "playing": 1929
+          "rank": 90,
+          "playing": 1858
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 82,
-          "playing": 1929
+          "rank": 84,
+          "playing": 1858
         }
       ]
     },
@@ -1544,8 +1551,8 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 90,
-          "playing": 3332
+          "rank": 91,
+          "playing": 2664
         }
       ]
     },
@@ -1556,30 +1563,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 91,
-          "playing": 4322
+          "rank": 92,
+          "playing": 5299
         },
         {
           "source": "explore:up-and-coming",
           "rank": 80,
-          "playing": 4381
-        }
-      ]
-    },
-    {
-      "universe_id": "10775292476",
-      "name": "Polish a Rock into a MIRROR✨",
-      "root_place_id": "84089161214602",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 92,
-          "playing": 2304
-        },
-        {
-          "source": "explore:up-and-coming",
-          "rank": 78,
-          "playing": 2317
+          "playing": 5299
         }
       ]
     },
@@ -1591,12 +1581,29 @@
         {
           "source": "explore:top-trending",
           "rank": 93,
-          "playing": 5303
+          "playing": 5424
         },
         {
           "source": "explore:up-and-coming",
-          "rank": 83,
-          "playing": 5303
+          "rank": 82,
+          "playing": 5424
+        }
+      ]
+    },
+    {
+      "universe_id": "10775292476",
+      "name": "Polish a Rock into a MIRROR✨",
+      "root_place_id": "84089161214602",
+      "sources": [
+        {
+          "source": "explore:top-trending",
+          "rank": 94,
+          "playing": 2545
+        },
+        {
+          "source": "explore:up-and-coming",
+          "rank": 78,
+          "playing": 2483
         }
       ]
     },
@@ -1607,25 +1614,13 @@
       "sources": [
         {
           "source": "explore:top-trending",
-          "rank": 94,
-          "playing": 2555
+          "rank": 95,
+          "playing": 2444
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 94,
-          "playing": 2555
-        }
-      ]
-    },
-    {
-      "universe_id": "8526168206",
-      "name": "99 Seconds To Survive",
-      "root_place_id": "81167577108165",
-      "sources": [
-        {
-          "source": "explore:top-trending",
-          "rank": 95,
-          "playing": 950
+          "playing": 2444
         }
       ]
     },
@@ -1637,12 +1632,12 @@
         {
           "source": "explore:top-trending",
           "rank": 96,
-          "playing": 3660
+          "playing": 3913
         },
         {
           "source": "explore:up-and-coming",
           "rank": 74,
-          "playing": 3601
+          "playing": 3913
         }
       ]
     },
@@ -1654,19 +1649,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 14,
-          "playing": 761
-        }
-      ]
-    },
-    {
-      "universe_id": "10778312932",
-      "name": "Real Plane Damage [CRASH PHYSICS]",
-      "root_place_id": "91523653293303",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 15,
-          "playing": 15006
+          "playing": 661
         }
       ]
     },
@@ -1677,8 +1660,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 16,
-          "playing": 7908
+          "rank": 15,
+          "playing": 8479
         }
       ]
     },
@@ -1689,13 +1672,13 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 21,
-          "playing": 13254
+          "rank": 20,
+          "playing": 13393
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 63,
-          "playing": 13254
+          "playing": 13393
         }
       ]
     },
@@ -1706,8 +1689,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 24,
-          "playing": 10008
+          "rank": 23,
+          "playing": 10755
         }
       ]
     },
@@ -1719,7 +1702,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 26,
-          "playing": 1753
+          "playing": 1954
         }
       ]
     },
@@ -1730,8 +1713,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 31,
-          "playing": 1765
+          "rank": 29,
+          "playing": 1891
         }
       ]
     },
@@ -1742,8 +1725,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 38,
-          "playing": 12695
+          "rank": 36,
+          "playing": 12942
         }
       ]
     },
@@ -1754,8 +1737,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 40,
-          "playing": 5059
+          "rank": 38,
+          "playing": 5349
         }
       ]
     },
@@ -1766,8 +1749,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 41,
-          "playing": 5567
+          "rank": 40,
+          "playing": 6258
         }
       ]
     },
@@ -1778,25 +1761,13 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 42,
-          "playing": 18110
+          "rank": 41,
+          "playing": 19767
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 83,
-          "playing": 18110
-        }
-      ]
-    },
-    {
-      "universe_id": "10778498499",
-      "name": "Build a Bike Park",
-      "root_place_id": "86572984511049",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 43,
-          "playing": 8810
+          "rank": 73,
+          "playing": 19767
         }
       ]
     },
@@ -1807,8 +1778,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 46,
-          "playing": 4466
+          "rank": 44,
+          "playing": 4781
         }
       ]
     },
@@ -1820,24 +1791,12 @@
         {
           "source": "explore:up-and-coming",
           "rank": 48,
-          "playing": 19150
+          "playing": 19528
         },
         {
           "source": "explore:top-playing-now",
           "rank": 75,
-          "playing": 19120
-        }
-      ]
-    },
-    {
-      "universe_id": "10776754936",
-      "name": "There is an Exit [MAZE 2]",
-      "root_place_id": "77279272891983",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 49,
-          "playing": 1225
+          "playing": 19535
         }
       ]
     },
@@ -1848,13 +1807,13 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 50,
-          "playing": 16177
+          "rank": 49,
+          "playing": 16611
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 97,
-          "playing": 16177
+          "rank": 96,
+          "playing": 16611
         }
       ]
     },
@@ -1865,18 +1824,30 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 51,
-          "playing": 28506
+          "rank": 50,
+          "playing": 29751
         },
         {
           "source": "explore:top-playing-now",
-          "rank": 50,
-          "playing": 28456
+          "rank": 48,
+          "playing": 29751
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 54,
-          "playing": 28456
+          "playing": 29691
+        }
+      ]
+    },
+    {
+      "universe_id": "10776754936",
+      "name": "There is an Exit [MAZE 2]",
+      "root_place_id": "77279272891983",
+      "sources": [
+        {
+          "source": "explore:up-and-coming",
+          "rank": 51,
+          "playing": 1210
         }
       ]
     },
@@ -1888,7 +1859,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 52,
-          "playing": 922
+          "playing": 777
         }
       ]
     },
@@ -1899,8 +1870,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 58,
-          "playing": 11660
+          "rank": 57,
+          "playing": 11729
         }
       ]
     },
@@ -1912,7 +1883,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 59,
-          "playing": 14395
+          "playing": 15779
         }
       ]
     },
@@ -1924,7 +1895,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 61,
-          "playing": 5854
+          "playing": 5748
         }
       ]
     },
@@ -1936,19 +1907,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 62,
-          "playing": 2833
-        }
-      ]
-    },
-    {
-      "universe_id": "10777195569",
-      "name": "Ink. [HORROR🎄]",
-      "root_place_id": "102560655645041",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 63,
-          "playing": 2298
+          "playing": 3181
         }
       ]
     },
@@ -1959,8 +1918,20 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
+          "rank": 63,
+          "playing": 2829
+        }
+      ]
+    },
+    {
+      "universe_id": "10777195569",
+      "name": "Ink. [HORROR🎄]",
+      "root_place_id": "102560655645041",
+      "sources": [
+        {
+          "source": "explore:up-and-coming",
           "rank": 64,
-          "playing": 3147
+          "playing": 2200
         }
       ]
     },
@@ -1972,7 +1943,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 65,
-          "playing": 3604
+          "playing": 4578
         }
       ]
     },
@@ -1984,7 +1955,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 67,
-          "playing": 4967
+          "playing": 5235
         }
       ]
     },
@@ -1996,7 +1967,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 68,
-          "playing": 6451
+          "playing": 6394
         }
       ]
     },
@@ -2007,8 +1978,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 70,
-          "playing": 11951
+          "rank": 69,
+          "playing": 12087
         }
       ]
     },
@@ -2019,8 +1990,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 72,
-          "playing": 6971
+          "rank": 70,
+          "playing": 7757
         }
       ]
     },
@@ -2032,12 +2003,12 @@
         {
           "source": "explore:up-and-coming",
           "rank": 75,
-          "playing": 3686
+          "playing": 3310
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 78,
-          "playing": 3686
+          "playing": 3310
         }
       ]
     },
@@ -2048,8 +2019,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 76,
-          "playing": 1406
+          "rank": 79,
+          "playing": 1427
         }
       ]
     },
@@ -2060,8 +2031,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 79,
-          "playing": 2673
+          "rank": 81,
+          "playing": 2514
         }
       ]
     },
@@ -2072,8 +2043,20 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
+          "rank": 83,
+          "playing": 3728
+        }
+      ]
+    },
+    {
+      "universe_id": "10775036366",
+      "name": "On Christmas Night [HORROR]",
+      "root_place_id": "96036504306763",
+      "sources": [
+        {
+          "source": "explore:up-and-coming",
           "rank": 85,
-          "playing": 3529
+          "playing": 2897
         }
       ]
     },
@@ -2085,48 +2068,7 @@
         {
           "source": "explore:up-and-coming",
           "rank": 86,
-          "playing": 2673
-        }
-      ]
-    },
-    {
-      "universe_id": "10775036366",
-      "name": "On Christmas Night [HORROR]",
-      "root_place_id": "96036504306763",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 87,
-          "playing": 2373
-        }
-      ]
-    },
-    {
-      "universe_id": "10775639088",
-      "name": "Melt Uranus 🧊",
-      "root_place_id": "99934588410154",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 88,
-          "playing": 1484
-        }
-      ]
-    },
-    {
-      "universe_id": "10261324687",
-      "name": "We Drive [2-5 Player Obby]",
-      "root_place_id": "114939399233307",
-      "sources": [
-        {
-          "source": "explore:up-and-coming",
-          "rank": 89,
-          "playing": 2813
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 7,
-          "playing": 2813
+          "playing": 2603
         }
       ]
     },
@@ -2137,8 +2079,8 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 91,
-          "playing": 958
+          "rank": 88,
+          "playing": 495
         }
       ]
     },
@@ -2149,20 +2091,20 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 92,
-          "playing": 302
+          "rank": 89,
+          "playing": 208
         }
       ]
     },
     {
-      "universe_id": "10778154660",
-      "name": "Unwrap 1 Million Layers! 🎁",
-      "root_place_id": "127434600350568",
+      "universe_id": "10775639088",
+      "name": "Melt Uranus 🧊",
+      "root_place_id": "99934588410154",
       "sources": [
         {
           "source": "explore:up-and-coming",
-          "rank": 94,
-          "playing": 913
+          "rank": 91,
+          "playing": 1445
         }
       ]
     },
@@ -2173,8 +2115,42 @@
       "sources": [
         {
           "source": "explore:up-and-coming",
+          "rank": 93,
+          "playing": 1723
+        }
+      ]
+    },
+    {
+      "universe_id": "10777337522",
+      "name": "[🌎] Crash Engine",
+      "root_place_id": "81268852194868",
+      "sources": [
+        {
+          "source": "explore:up-and-coming",
+          "rank": 94,
+          "playing": 22506
+        },
+        {
+          "source": "explore:top-playing-now",
+          "rank": 67,
+          "playing": 22701
+        }
+      ]
+    },
+    {
+      "universe_id": "10261324687",
+      "name": "We Drive [2-5 Player Obby]",
+      "root_place_id": "114939399233307",
+      "sources": [
+        {
+          "source": "explore:up-and-coming",
           "rank": 95,
-          "playing": 1579
+          "playing": 2221
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 7,
+          "playing": 2230
         }
       ]
     },
@@ -2186,24 +2162,7 @@
         {
           "source": "explore:top-playing-now",
           "rank": 1,
-          "playing": 844546
-        }
-      ]
-    },
-    {
-      "universe_id": "994732206",
-      "name": "Blox Fruits",
-      "root_place_id": "2753915549",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 4,
-          "playing": 400417
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 56,
-          "playing": 400417
+          "playing": 828678
         }
       ]
     },
@@ -2214,13 +2173,30 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 5,
-          "playing": 398622
+          "rank": 4,
+          "playing": 429650
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 47,
-          "playing": 398622
+          "playing": 429650
+        }
+      ]
+    },
+    {
+      "universe_id": "994732206",
+      "name": "Blox Fruits",
+      "root_place_id": "2753915549",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 5,
+          "playing": 393970
+        },
+        {
+          "source": "explore:top-revisited",
+          "rank": 56,
+          "playing": 394228
         }
       ]
     },
@@ -2231,13 +2207,13 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 7,
-          "playing": 232288
+          "rank": 6,
+          "playing": 244899
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 26,
-          "playing": 232030
+          "playing": 244899
         }
       ]
     },
@@ -2249,7 +2225,7 @@
         {
           "source": "explore:top-playing-now",
           "rank": 8,
-          "playing": 211101
+          "playing": 231574
         }
       ]
     },
@@ -2261,12 +2237,12 @@
         {
           "source": "explore:top-playing-now",
           "rank": 9,
-          "playing": 210099
+          "playing": 205950
         },
         {
           "source": "explore:top-revisited",
           "rank": 61,
-          "playing": 210099
+          "playing": 206023
         }
       ]
     },
@@ -2278,12 +2254,12 @@
         {
           "source": "explore:top-playing-now",
           "rank": 10,
-          "playing": 121019
+          "playing": 124628
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 60,
-          "playing": 121019
+          "playing": 124628
         }
       ]
     },
@@ -2295,12 +2271,12 @@
         {
           "source": "explore:top-playing-now",
           "rank": 11,
-          "playing": 113554
+          "playing": 105454
         },
         {
           "source": "explore:top-revisited",
           "rank": 50,
-          "playing": 113554
+          "playing": 105454
         }
       ]
     },
@@ -2312,12 +2288,24 @@
         {
           "source": "explore:top-playing-now",
           "rank": 12,
-          "playing": 105327
+          "playing": 105230
         },
         {
           "source": "explore:top-revisited",
           "rank": 11,
-          "playing": 105164
+          "playing": 105230
+        }
+      ]
+    },
+    {
+      "universe_id": "6701277882",
+      "name": "[☁️UPD] Fish It! 🐟",
+      "root_place_id": "121864768012064",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 13,
+          "playing": 100809
         }
       ]
     },
@@ -2329,7 +2317,24 @@
         {
           "source": "explore:top-playing-now",
           "rank": 14,
-          "playing": 87760
+          "playing": 93125
+        }
+      ]
+    },
+    {
+      "universe_id": "5361032378",
+      "name": "Sol's RNG x Ado",
+      "root_place_id": "15532962292",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 15,
+          "playing": 89699
+        },
+        {
+          "source": "explore:top-revisited",
+          "rank": 59,
+          "playing": 95335
         }
       ]
     },
@@ -2340,20 +2345,8 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 15,
-          "playing": 83999
-        }
-      ]
-    },
-    {
-      "universe_id": "6701277882",
-      "name": "[☁️UPD] Fish It! 🐟",
-      "root_place_id": "121864768012064",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 16,
-          "playing": 83281
+          "rank": 17,
+          "playing": 85926
         }
       ]
     },
@@ -2364,18 +2357,18 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 17,
-          "playing": 82867
+          "rank": 19,
+          "playing": 80120
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 65,
-          "playing": 82878
+          "playing": 80120
         },
         {
           "source": "explore:top-revisited",
           "rank": 30,
-          "playing": 82878
+          "playing": 80120
         }
       ]
     },
@@ -2386,35 +2379,18 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 19,
-          "playing": 77789
+          "rank": 20,
+          "playing": 73986
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 84,
-          "playing": 77806
+          "playing": 74128
         },
         {
           "source": "explore:top-revisited",
           "rank": 72,
-          "playing": 77806
-        }
-      ]
-    },
-    {
-      "universe_id": "3183403065",
-      "name": "[🩷UPD 21.5⛩️] Anime Adventures",
-      "root_place_id": "8304191830",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 20,
-          "playing": 72180
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 5,
-          "playing": 72180
+          "playing": 73986
         }
       ]
     },
@@ -2426,12 +2402,29 @@
         {
           "source": "explore:top-playing-now",
           "rank": 21,
-          "playing": 71599
+          "playing": 73435
         },
         {
           "source": "explore:top-revisited",
           "rank": 20,
-          "playing": 71599
+          "playing": 73435
+        }
+      ]
+    },
+    {
+      "universe_id": "3183403065",
+      "name": "[🩷UPD 21.5⛩️] Anime Adventures",
+      "root_place_id": "8304191830",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 22,
+          "playing": 71621
+        },
+        {
+          "source": "explore:top-revisited",
+          "rank": 5,
+          "playing": 71621
         }
       ]
     },
@@ -2442,8 +2435,8 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 22,
-          "playing": 63737
+          "rank": 23,
+          "playing": 64488
         }
       ]
     },
@@ -2454,42 +2447,18 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 23,
-          "playing": 61809
+          "rank": 24,
+          "playing": 62135
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 88,
-          "playing": 61809
+          "playing": 62135
         },
         {
           "source": "explore:top-revisited",
           "rank": 86,
-          "playing": 61809
-        }
-      ]
-    },
-    {
-      "universe_id": "10323282681",
-      "name": "[🍵] Roburbia [WELL-BEING UPDATE]",
-      "root_place_id": "88188124447968",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 24,
-          "playing": 60802
-        }
-      ]
-    },
-    {
-      "universe_id": "3317771874",
-      "name": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
-      "root_place_id": "8737899170",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 25,
-          "playing": 59473
+          "playing": 62135
         }
       ]
     },
@@ -2500,8 +2469,32 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
+          "rank": 25,
+          "playing": 61893
+        }
+      ]
+    },
+    {
+      "universe_id": "10323282681",
+      "name": "[🍵] Roburbia [WELL-BEING UPDATE]",
+      "root_place_id": "88188124447968",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
           "rank": 26,
-          "playing": 58748
+          "playing": 59124
+        }
+      ]
+    },
+    {
+      "universe_id": "3317771874",
+      "name": "🎁 [FREE GIFT] Pet Simulator 99! 🎉",
+      "root_place_id": "8737899170",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 27,
+          "playing": 55601
         }
       ]
     },
@@ -2512,47 +2505,25 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 27,
-          "playing": 55447
+          "rank": 28,
+          "playing": 55543
         },
         {
           "source": "explore:top-revisited",
           "rank": 47,
-          "playing": 55447
+          "playing": 55485
         }
       ]
     },
     {
-      "universe_id": "5361032378",
-      "name": "Sol's RNG x Ado",
-      "root_place_id": "15532962292",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 28,
-          "playing": 52219
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 59,
-          "playing": 51920
-        }
-      ]
-    },
-    {
-      "universe_id": "2711375305",
-      "name": "Catalog Avatar Creator",
-      "root_place_id": "7041939546",
+      "universe_id": "1202096104",
+      "name": "Driving Empire [AIR UPDATE ✈️🚁]",
+      "root_place_id": "3351674303",
       "sources": [
         {
           "source": "explore:top-playing-now",
           "rank": 29,
-          "playing": 50309
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 74,
-          "playing": 50309
+          "playing": 51503
         }
       ]
     },
@@ -2564,19 +2535,24 @@
         {
           "source": "explore:top-playing-now",
           "rank": 30,
-          "playing": 49228
+          "playing": 50440
         }
       ]
     },
     {
-      "universe_id": "1202096104",
-      "name": "Driving Empire [AIR UPDATE ✈️🚁]",
-      "root_place_id": "3351674303",
+      "universe_id": "2711375305",
+      "name": "Catalog Avatar Creator",
+      "root_place_id": "7041939546",
       "sources": [
         {
           "source": "explore:top-playing-now",
           "rank": 31,
-          "playing": 47630
+          "playing": 47198
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 74,
+          "playing": 47198
         }
       ]
     },
@@ -2587,47 +2563,42 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 32,
-          "playing": 45557
+          "rank": 33,
+          "playing": 44882
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 61,
-          "playing": 45557
+          "playing": 44882
         }
       ]
     },
     {
-      "universe_id": "10773149360",
-      "name": "Half Punch",
-      "root_place_id": "73547227876007",
+      "universe_id": "5203828273",
+      "name": "[⏳] Dress To Impress",
+      "root_place_id": "15101393044",
       "sources": [
         {
           "source": "explore:top-playing-now",
           "rank": 35,
-          "playing": 40113
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 39,
-          "playing": 40326
+          "playing": 43940
         }
       ]
     },
     {
-      "universe_id": "6931042565",
-      "name": "[UPD] Volleyball Legends",
-      "root_place_id": "73956553001240",
+      "universe_id": "6504986360",
+      "name": "[🌌PT2] Bubble Gum Simulator INFINITY",
+      "root_place_id": "85896571713843",
       "sources": [
         {
           "source": "explore:top-playing-now",
           "rank": 36,
-          "playing": 39092
+          "playing": 41683
         },
         {
           "source": "explore:top-revisited",
-          "rank": 62,
-          "playing": 39092
+          "rank": 33,
+          "playing": 41683
         }
       ]
     },
@@ -2639,12 +2610,29 @@
         {
           "source": "explore:top-playing-now",
           "rank": 37,
-          "playing": 39009
+          "playing": 40736
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 64,
-          "playing": 39088
+          "playing": 40736
+        }
+      ]
+    },
+    {
+      "universe_id": "10773149360",
+      "name": "Half Punch",
+      "root_place_id": "73547227876007",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 38,
+          "playing": 40714
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 39,
+          "playing": 40661
         }
       ]
     },
@@ -2655,20 +2643,25 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 38,
-          "playing": 38767
+          "rank": 39,
+          "playing": 38578
         }
       ]
     },
     {
-      "universe_id": "5203828273",
-      "name": "[⏳] Dress To Impress",
-      "root_place_id": "15101393044",
+      "universe_id": "6931042565",
+      "name": "[UPD] Volleyball Legends",
+      "root_place_id": "73956553001240",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 39,
-          "playing": 38118
+          "rank": 40,
+          "playing": 37622
+        },
+        {
+          "source": "explore:top-revisited",
+          "rank": 62,
+          "playing": 37622
         }
       ]
     },
@@ -2680,7 +2673,7 @@
         {
           "source": "explore:top-playing-now",
           "rank": 41,
-          "playing": 35136
+          "playing": 36380
         }
       ]
     },
@@ -2691,8 +2684,8 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 42,
-          "playing": 33025
+          "rank": 43,
+          "playing": 33416
         }
       ]
     },
@@ -2703,8 +2696,8 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 43,
-          "playing": 32065
+          "rank": 44,
+          "playing": 32246
         }
       ]
     },
@@ -2715,13 +2708,30 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 44,
-          "playing": 30785
+          "rank": 46,
+          "playing": 31301
         },
         {
           "source": "explore:top-revisited",
           "rank": 77,
-          "playing": 30900
+          "playing": 31088
+        }
+      ]
+    },
+    {
+      "universe_id": "3240075297",
+      "name": "Berry Avenue 🏠 RP",
+      "root_place_id": "8481844229",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 49,
+          "playing": 28923
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 70,
+          "playing": 28923
         }
       ]
     },
@@ -2732,30 +2742,13 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 45,
-          "playing": 30100
+          "rank": 50,
+          "playing": 28529
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 21,
-          "playing": 30100
-        }
-      ]
-    },
-    {
-      "universe_id": "6504986360",
-      "name": "[🌌PT2] Bubble Gum Simulator INFINITY",
-      "root_place_id": "85896571713843",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 46,
-          "playing": 29386
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 33,
-          "playing": 29386
+          "playing": 28529
         }
       ]
     },
@@ -2766,25 +2759,8 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 47,
-          "playing": 29241
-        }
-      ]
-    },
-    {
-      "universe_id": "10769851460",
-      "name": "[❄️LABS] Criminal Simulator 💰",
-      "root_place_id": "83048653078891",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
           "rank": 51,
-          "playing": 27689
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 15,
-          "playing": 27689
+          "playing": 28096
         }
       ]
     },
@@ -2796,24 +2772,7 @@
         {
           "source": "explore:top-playing-now",
           "rank": 52,
-          "playing": 26499
-        }
-      ]
-    },
-    {
-      "universe_id": "7529591378",
-      "name": "[ALPHA] Practical Basketball",
-      "root_place_id": "80681221431821",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 54,
-          "playing": 24882
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 31,
-          "playing": 24882
+          "playing": 27296
         }
       ]
     },
@@ -2824,112 +2783,25 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 55,
-          "playing": 24599
+          "rank": 53,
+          "playing": 26689
         }
       ]
     },
     {
-      "universe_id": "2619619496",
-      "name": "[☃️S18] BedWars",
-      "root_place_id": "6872265039",
+      "universe_id": "10769851460",
+      "name": "[❄️LABS] Criminal Simulator 💰",
+      "root_place_id": "83048653078891",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 56,
-          "playing": 24417
-        }
-      ]
-    },
-    {
-      "universe_id": "9978329815",
-      "name": "Mukbang Game [Testing]🍜🍧!",
-      "root_place_id": "74188431054457",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 57,
-          "playing": 24339
-        }
-      ]
-    },
-    {
-      "universe_id": "9167377564",
-      "name": "100 Days at Sea ",
-      "root_place_id": "70411440483149",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 58,
-          "playing": 24086
-        }
-      ]
-    },
-    {
-      "universe_id": "1831550657",
-      "name": "🎁 Creatures of Sonaria 🎄 Survive Kaiju Animals",
-      "root_place_id": "5233782396",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 59,
-          "playing": 24039
+          "rank": 54,
+          "playing": 26664
         },
         {
           "source": "explore:fun-with-friends",
-          "rank": 77,
-          "playing": 24039
-        },
-        {
-          "source": "explore:top-revisited",
-          "rank": 19,
-          "playing": 24039
-        }
-      ]
-    },
-    {
-      "universe_id": "3240075297",
-      "name": "Berry Avenue 🏠 RP",
-      "root_place_id": "8481844229",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 60,
-          "playing": 24021
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 70,
-          "playing": 24021
-        }
-      ]
-    },
-    {
-      "universe_id": "7436755782",
-      "name": "[🎅] Grow a Garden 🌶️",
-      "root_place_id": "126884695634066",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 61,
-          "playing": 23858
-        }
-      ]
-    },
-    {
-      "universe_id": "10155360168",
-      "name": "[WINTER!] Illegal Soccer",
-      "root_place_id": "126987974021910",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 62,
-          "playing": 23668
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 80,
-          "playing": 23668
+          "rank": 15,
+          "playing": 26664
         }
       ]
     },
@@ -2940,8 +2812,8 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 63,
-          "playing": 23552
+          "rank": 55,
+          "playing": 25269
         }
       ]
     },
@@ -2952,13 +2824,95 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 65,
-          "playing": 23412
+          "rank": 58,
+          "playing": 24723
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 6,
-          "playing": 23301
+          "playing": 24986
+        }
+      ]
+    },
+    {
+      "universe_id": "10155360168",
+      "name": "[WINTER!] Illegal Soccer",
+      "root_place_id": "126987974021910",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 61,
+          "playing": 24042
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 80,
+          "playing": 24042
+        }
+      ]
+    },
+    {
+      "universe_id": "9978329815",
+      "name": "Mukbang Game [Testing]🍜🍧!",
+      "root_place_id": "74188431054457",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 62,
+          "playing": 23988
+        }
+      ]
+    },
+    {
+      "universe_id": "7436755782",
+      "name": "[🎅] Grow a Garden 🌶️",
+      "root_place_id": "126884695634066",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 63,
+          "playing": 23544
+        }
+      ]
+    },
+    {
+      "universe_id": "2619619496",
+      "name": "[☃️S18] BedWars",
+      "root_place_id": "6872265039",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 64,
+          "playing": 23230
+        }
+      ]
+    },
+    {
+      "universe_id": "9167377564",
+      "name": "100 Days at Sea ",
+      "root_place_id": "70411440483149",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 65,
+          "playing": 23024
+        }
+      ]
+    },
+    {
+      "universe_id": "4839802560",
+      "name": "LifeTogether 🏠 RP",
+      "root_place_id": "13967668166",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 66,
+          "playing": 22799
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 79,
+          "playing": 22799
         }
       ]
     },
@@ -2970,94 +2924,34 @@
         {
           "source": "explore:top-playing-now",
           "rank": 68,
-          "playing": 22047
+          "playing": 22491
         },
         {
           "source": "explore:fun-with-friends",
           "rank": 58,
-          "playing": 22167
+          "playing": 22491
         }
       ]
     },
     {
-      "universe_id": "10772066587",
-      "name": "[SURVIVAL] NIGHT WITH OPAH",
-      "root_place_id": "91246277860636",
+      "universe_id": "1831550657",
+      "name": "🎁 Creatures of Sonaria 🎄 Survive Kaiju Animals",
+      "root_place_id": "5233782396",
       "sources": [
         {
           "source": "explore:top-playing-now",
           "rank": 69,
-          "playing": 21627
-        }
-      ]
-    },
-    {
-      "universe_id": "9796898051",
-      "name": "Drill to Earth’s Core 🌎",
-      "root_place_id": "101906032112547",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 70,
-          "playing": 20361
+          "playing": 22027
         },
         {
           "source": "explore:fun-with-friends",
-          "rank": 30,
-          "playing": 20450
-        }
-      ]
-    },
-    {
-      "universe_id": "4839802560",
-      "name": "LifeTogether 🏠 RP",
-      "root_place_id": "13967668166",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 71,
-          "playing": 20349
+          "rank": 77,
+          "playing": 22073
         },
         {
-          "source": "explore:fun-with-friends",
-          "rank": 79,
-          "playing": 20349
-        }
-      ]
-    },
-    {
-      "universe_id": "10777337522",
-      "name": "[🌎] Crash Engine",
-      "root_place_id": "81268852194868",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 72,
-          "playing": 20115
-        }
-      ]
-    },
-    {
-      "universe_id": "9294074907",
-      "name": "[FPS] One Tap",
-      "root_place_id": "90568084448279",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 76,
-          "playing": 18744
-        }
-      ]
-    },
-    {
-      "universe_id": "10772471673",
-      "name": "Slay or Nay 💅 AI Fashion Judges",
-      "root_place_id": "91422368408587",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 78,
-          "playing": 18498
+          "source": "explore:top-revisited",
+          "rank": 19,
+          "playing": 22073
         }
       ]
     },
@@ -3068,97 +2962,20 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 79,
-          "playing": 18429
+          "rank": 70,
+          "playing": 21184
         }
       ]
     },
     {
-      "universe_id": "8178086002",
-      "name": "[UPD] Lethal Ape Experience",
-      "root_place_id": "117713779364528",
+      "universe_id": "9294074907",
+      "name": "[FPS] One Tap",
+      "root_place_id": "90568084448279",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 80,
-          "playing": 18414
-        }
-      ]
-    },
-    {
-      "universe_id": "10772158628",
-      "name": "Melt & Steal an Egg",
-      "root_place_id": "111605641107400",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 81,
-          "playing": 18249
-        }
-      ]
-    },
-    {
-      "universe_id": "10774769300",
-      "name": "[🏞️ UPDATE] River Hunter",
-      "root_place_id": "92700843475315",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 82,
-          "playing": 18127
-        }
-      ]
-    },
-    {
-      "universe_id": "10770604649",
-      "name": "BloxNG [CRASH PHYSICS] 💥",
-      "root_place_id": "83784149502814",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 84,
-          "playing": 17963
-        }
-      ]
-    },
-    {
-      "universe_id": "5995470825",
-      "name": "[🔥PETS!] Hypershot",
-      "root_place_id": "17516596118",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 86,
-          "playing": 17689
-        }
-      ]
-    },
-    {
-      "universe_id": "7219654364",
-      "name": "[❄️PLUS DAYS] Murderers VS Sheriffs",
-      "root_place_id": "135856908115931",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 87,
-          "playing": 17240
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 48,
-          "playing": 17529
-        }
-      ]
-    },
-    {
-      "universe_id": "7671049560",
-      "name": "The Forge [SKILLS]",
-      "root_place_id": "76558904092080",
-      "sources": [
-        {
-          "source": "explore:top-playing-now",
-          "rank": 88,
-          "playing": 17224
+          "rank": 74,
+          "playing": 19745
         }
       ]
     },
@@ -3169,20 +2986,61 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 90,
-          "playing": 17040
+          "rank": 76,
+          "playing": 19419
         }
       ]
     },
     {
-      "universe_id": "10776415800",
-      "name": "100% MURDERER",
-      "root_place_id": "107048881548426",
+      "universe_id": "10772066587",
+      "name": "[SURVIVAL] NIGHT WITH OPAH",
+      "root_place_id": "91246277860636",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 92,
-          "playing": 16530
+          "rank": 77,
+          "playing": 19295
+        }
+      ]
+    },
+    {
+      "universe_id": "9796898051",
+      "name": "Drill to Earth’s Core 🌎",
+      "root_place_id": "101906032112547",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 78,
+          "playing": 19142
+        },
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 30,
+          "playing": 19142
+        }
+      ]
+    },
+    {
+      "universe_id": "10770604649",
+      "name": "BloxNG [CRASH PHYSICS] 💥",
+      "root_place_id": "83784149502814",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 79,
+          "playing": 19126
+        }
+      ]
+    },
+    {
+      "universe_id": "10772471673",
+      "name": "Slay or Nay 💅 AI Fashion Judges",
+      "root_place_id": "91422368408587",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 80,
+          "playing": 19020
         }
       ]
     },
@@ -3193,54 +3051,97 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 93,
-          "playing": 16288
+          "rank": 82,
+          "playing": 18761
         }
       ]
     },
     {
-      "universe_id": "10774753641",
-      "name": "Silent Killer Simulator",
-      "root_place_id": "120256203702735",
+      "universe_id": "6774320049",
+      "name": "Dubai 🏡 RP [WINTER! ❄️]",
+      "root_place_id": "122485613019196",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 94,
-          "playing": 16266
-        },
-        {
-          "source": "explore:fun-with-friends",
-          "rank": 37,
-          "playing": 16124
+          "rank": 83,
+          "playing": 18622
         }
       ]
     },
     {
-      "universe_id": "4342047058",
-      "name": "[UPDATE] Guts & Blackpowder",
-      "root_place_id": "12334109280",
+      "universe_id": "8178086002",
+      "name": "[UPD] Lethal Ape Experience",
+      "root_place_id": "117713779364528",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 95,
-          "playing": 16220
+          "rank": 84,
+          "playing": 18483
+        }
+      ]
+    },
+    {
+      "universe_id": "5995470825",
+      "name": "[🔥PETS!] Hypershot",
+      "root_place_id": "17516596118",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 87,
+          "playing": 18109
+        }
+      ]
+    },
+    {
+      "universe_id": "7529591378",
+      "name": "[ALPHA] Practical Basketball",
+      "root_place_id": "80681221431821",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 88,
+          "playing": 17925
         },
         {
           "source": "explore:top-revisited",
-          "rank": 88,
-          "playing": 16238
+          "rank": 31,
+          "playing": 17925
         }
       ]
     },
     {
-      "universe_id": "10774051115",
-      "name": "Clean The Ballpit! ",
-      "root_place_id": "126221718321318",
+      "universe_id": "10772158628",
+      "name": "Melt & Steal an Egg",
+      "root_place_id": "111605641107400",
       "sources": [
         {
           "source": "explore:top-playing-now",
-          "rank": 96,
-          "playing": 16189
+          "rank": 89,
+          "playing": 17916
+        }
+      ]
+    },
+    {
+      "universe_id": "10776415800",
+      "name": "100% MURDERER",
+      "root_place_id": "107048881548426",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 90,
+          "playing": 17740
+        }
+      ]
+    },
+    {
+      "universe_id": "2992873140",
+      "name": "Emergency Hamburg",
+      "root_place_id": "7711635737",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 91,
+          "playing": 17478
         }
       ]
     },
@@ -3251,8 +3152,68 @@
       "sources": [
         {
           "source": "explore:top-playing-now",
+          "rank": 92,
+          "playing": 17248
+        }
+      ]
+    },
+    {
+      "universe_id": "10774769300",
+      "name": "[🏞️ UPDATE] River Hunter",
+      "root_place_id": "92700843475315",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 93,
+          "playing": 17222
+        }
+      ]
+    },
+    {
+      "universe_id": "7671049560",
+      "name": "The Forge [SKILLS]",
+      "root_place_id": "76558904092080",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 94,
+          "playing": 17175
+        }
+      ]
+    },
+    {
+      "universe_id": "10774051115",
+      "name": "Clean The Ballpit! ",
+      "root_place_id": "126221718321318",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 95,
+          "playing": 16913
+        }
+      ]
+    },
+    {
+      "universe_id": "1000233041",
+      "name": "3008 [2.75]",
+      "root_place_id": "2768379856",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
+          "rank": 97,
+          "playing": 16517
+        }
+      ]
+    },
+    {
+      "universe_id": "3310460039",
+      "name": "🚨BARRY'S PRISON RUN! (OBBY)",
+      "root_place_id": "8712817601",
+      "sources": [
+        {
+          "source": "explore:top-playing-now",
           "rank": 98,
-          "playing": 16167
+          "playing": 16399
         }
       ]
     },
@@ -3264,7 +3225,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 2,
-          "playing": 2424
+          "playing": 1915
         }
       ]
     },
@@ -3276,7 +3237,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 3,
-          "playing": 5796
+          "playing": 4971
         }
       ]
     },
@@ -3288,7 +3249,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 4,
-          "playing": 10904
+          "playing": 10671
         }
       ]
     },
@@ -3300,7 +3261,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 5,
-          "playing": 3963
+          "playing": 3352
         }
       ]
     },
@@ -3312,7 +3273,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 11,
-          "playing": 3938
+          "playing": 3608
         }
       ]
     },
@@ -3324,7 +3285,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 12,
-          "playing": 6064
+          "playing": 6062
         }
       ]
     },
@@ -3336,7 +3297,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 13,
-          "playing": 15720
+          "playing": 16073
         }
       ]
     },
@@ -3348,7 +3309,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 14,
-          "playing": 10684
+          "playing": 12491
         }
       ]
     },
@@ -3360,7 +3321,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 16,
-          "playing": 14805
+          "playing": 14824
         }
       ]
     },
@@ -3372,7 +3333,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 17,
-          "playing": 4911
+          "playing": 4514
         }
       ]
     },
@@ -3384,7 +3345,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 18,
-          "playing": 2129
+          "playing": 1647
         }
       ]
     },
@@ -3396,7 +3357,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 20,
-          "playing": 4790
+          "playing": 3712
         }
       ]
     },
@@ -3408,7 +3369,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 22,
-          "playing": 1846
+          "playing": 1700
         }
       ]
     },
@@ -3420,7 +3381,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 23,
-          "playing": 3176
+          "playing": 2336
         }
       ]
     },
@@ -3432,7 +3393,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 24,
-          "playing": 1906
+          "playing": 1670
         }
       ]
     },
@@ -3444,7 +3405,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 25,
-          "playing": 4578
+          "playing": 4508
         }
       ]
     },
@@ -3456,7 +3417,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 27,
-          "playing": 2474
+          "playing": 2328
         }
       ]
     },
@@ -3468,7 +3429,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 28,
-          "playing": 687
+          "playing": 697
         }
       ]
     },
@@ -3480,7 +3441,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 32,
-          "playing": 1195
+          "playing": 1006
         }
       ]
     },
@@ -3492,7 +3453,31 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 33,
-          "playing": 12486
+          "playing": 13341
+        }
+      ]
+    },
+    {
+      "universe_id": "10775473753",
+      "name": "SQUARE UP",
+      "root_place_id": "131553473495083",
+      "sources": [
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 36,
+          "playing": 3791
+        }
+      ]
+    },
+    {
+      "universe_id": "10774753641",
+      "name": "Silent Killer Simulator",
+      "root_place_id": "120256203702735",
+      "sources": [
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 37,
+          "playing": 16144
         }
       ]
     },
@@ -3504,7 +3489,19 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 38,
-          "playing": 1121
+          "playing": 1139
+        }
+      ]
+    },
+    {
+      "universe_id": "9885372266",
+      "name": "Unseen Liminality",
+      "root_place_id": "82797688803922",
+      "sources": [
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 41,
+          "playing": 5390
         }
       ]
     },
@@ -3516,7 +3513,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 44,
-          "playing": 4864
+          "playing": 4243
         }
       ]
     },
@@ -3528,7 +3525,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 45,
-          "playing": 2382
+          "playing": 2270
         }
       ]
     },
@@ -3540,7 +3537,19 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 46,
-          "playing": 2119
+          "playing": 2054
+        }
+      ]
+    },
+    {
+      "universe_id": "7219654364",
+      "name": "[❄️PLUS DAYS] Murderers VS Sheriffs",
+      "root_place_id": "135856908115931",
+      "sources": [
+        {
+          "source": "explore:fun-with-friends",
+          "rank": 48,
+          "playing": 12370
         }
       ]
     },
@@ -3552,7 +3561,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 49,
-          "playing": 1244
+          "playing": 1008
         }
       ]
     },
@@ -3564,7 +3573,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 50,
-          "playing": 3691
+          "playing": 3514
         }
       ]
     },
@@ -3576,7 +3585,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 52,
-          "playing": 1537
+          "playing": 1515
         }
       ]
     },
@@ -3588,7 +3597,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 53,
-          "playing": 2812
+          "playing": 2609
         }
       ]
     },
@@ -3600,7 +3609,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 55,
-          "playing": 8795
+          "playing": 9668
         }
       ]
     },
@@ -3612,7 +3621,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 56,
-          "playing": 1700
+          "playing": 1463
         }
       ]
     },
@@ -3624,7 +3633,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 57,
-          "playing": 3238
+          "playing": 3156
         }
       ]
     },
@@ -3636,7 +3645,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 59,
-          "playing": 7381
+          "playing": 7732
         }
       ]
     },
@@ -3648,7 +3657,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 62,
-          "playing": 3513
+          "playing": 3335
         }
       ]
     },
@@ -3660,7 +3669,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 68,
-          "playing": 4618
+          "playing": 5027
         }
       ]
     },
@@ -3672,7 +3681,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 69,
-          "playing": 1009
+          "playing": 852
         }
       ]
     },
@@ -3684,7 +3693,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 71,
-          "playing": 11996
+          "playing": 12628
         }
       ]
     },
@@ -3696,7 +3705,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 72,
-          "playing": 7890
+          "playing": 7762
         }
       ]
     },
@@ -3708,7 +3717,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 73,
-          "playing": 8032
+          "playing": 7661
         }
       ]
     },
@@ -3720,7 +3729,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 75,
-          "playing": 2339
+          "playing": 1323
         }
       ]
     },
@@ -3732,7 +3741,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 76,
-          "playing": 2361
+          "playing": 1983
         }
       ]
     },
@@ -3744,7 +3753,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 81,
-          "playing": 4943
+          "playing": 4525
         }
       ]
     },
@@ -3756,7 +3765,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 82,
-          "playing": 2348
+          "playing": 2216
         }
       ]
     },
@@ -3768,7 +3777,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 83,
-          "playing": 1316
+          "playing": 1263
         }
       ]
     },
@@ -3780,7 +3789,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 86,
-          "playing": 2180
+          "playing": 1890
         }
       ]
     },
@@ -3792,7 +3801,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 89,
-          "playing": 5432
+          "playing": 5382
         }
       ]
     },
@@ -3804,12 +3813,12 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 90,
-          "playing": 7648
+          "playing": 6659
         },
         {
           "source": "explore:top-revisited",
           "rank": 2,
-          "playing": 7625
+          "playing": 6601
         }
       ]
     },
@@ -3821,7 +3830,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 91,
-          "playing": 1318
+          "playing": 1242
         }
       ]
     },
@@ -3833,7 +3842,7 @@
         {
           "source": "explore:fun-with-friends",
           "rank": 93,
-          "playing": 11235
+          "playing": 11895
         }
       ]
     },
@@ -3845,7 +3854,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 1,
-          "playing": 714
+          "playing": 656
         }
       ]
     },
@@ -3857,7 +3866,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 3,
-          "playing": 1575
+          "playing": 1530
         }
       ]
     },
@@ -3869,7 +3878,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 6,
-          "playing": 6904
+          "playing": 7092
         }
       ]
     },
@@ -3881,7 +3890,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 8,
-          "playing": 383
+          "playing": 329
         }
       ]
     },
@@ -3893,7 +3902,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 9,
-          "playing": 1032
+          "playing": 1049
         }
       ]
     },
@@ -3905,7 +3914,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 12,
-          "playing": 1147
+          "playing": 1183
         }
       ]
     },
@@ -3917,7 +3926,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 13,
-          "playing": 569
+          "playing": 554
         }
       ]
     },
@@ -3929,7 +3938,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 14,
-          "playing": 289
+          "playing": 226
         }
       ]
     },
@@ -3941,7 +3950,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 15,
-          "playing": 10345
+          "playing": 9084
         }
       ]
     },
@@ -3953,7 +3962,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 16,
-          "playing": 1226
+          "playing": 1087
         }
       ]
     },
@@ -3965,7 +3974,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 17,
-          "playing": 1746
+          "playing": 1773
         }
       ]
     },
@@ -3977,7 +3986,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 18,
-          "playing": 3354
+          "playing": 3415
         }
       ]
     },
@@ -3989,7 +3998,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 21,
-          "playing": 9313
+          "playing": 8826
         }
       ]
     },
@@ -4001,7 +4010,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 22,
-          "playing": 3418
+          "playing": 2950
         }
       ]
     },
@@ -4013,7 +4022,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 23,
-          "playing": 1476
+          "playing": 1355
         }
       ]
     },
@@ -4025,7 +4034,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 24,
-          "playing": 2878
+          "playing": 2894
         }
       ]
     },
@@ -4037,7 +4046,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 25,
-          "playing": 3613
+          "playing": 2735
         }
       ]
     },
@@ -4049,7 +4058,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 26,
-          "playing": 1930
+          "playing": 2149
         }
       ]
     },
@@ -4061,7 +4070,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 27,
-          "playing": 213
+          "playing": 119
         }
       ]
     },
@@ -4073,7 +4082,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 28,
-          "playing": 738
+          "playing": 804
         }
       ]
     },
@@ -4085,7 +4094,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 29,
-          "playing": 1177
+          "playing": 1108
         }
       ]
     },
@@ -4097,7 +4106,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 32,
-          "playing": 2691
+          "playing": 2620
         }
       ]
     },
@@ -4109,7 +4118,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 34,
-          "playing": 430
+          "playing": 434
         }
       ]
     },
@@ -4121,7 +4130,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 35,
-          "playing": 1565
+          "playing": 1542
         }
       ]
     },
@@ -4133,7 +4142,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 36,
-          "playing": 135
+          "playing": 133
         }
       ]
     },
@@ -4145,7 +4154,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 37,
-          "playing": 4881
+          "playing": 4708
         }
       ]
     },
@@ -4157,7 +4166,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 38,
-          "playing": 252
+          "playing": 256
         }
       ]
     },
@@ -4169,7 +4178,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 39,
-          "playing": 3346
+          "playing": 3256
         }
       ]
     },
@@ -4181,7 +4190,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 40,
-          "playing": 5011
+          "playing": 4985
         }
       ]
     },
@@ -4193,7 +4202,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 41,
-          "playing": 865
+          "playing": 907
         }
       ]
     },
@@ -4205,7 +4214,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 42,
-          "playing": 231
+          "playing": 750
         }
       ]
     },
@@ -4217,7 +4226,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 43,
-          "playing": 5825
+          "playing": 5966
         }
       ]
     },
@@ -4229,7 +4238,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 44,
-          "playing": 997
+          "playing": 1204
         }
       ]
     },
@@ -4241,7 +4250,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 45,
-          "playing": 1465
+          "playing": 1441
         }
       ]
     },
@@ -4253,7 +4262,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 46,
-          "playing": 6568
+          "playing": 6572
         }
       ]
     },
@@ -4265,7 +4274,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 48,
-          "playing": 332
+          "playing": 342
         }
       ]
     },
@@ -4277,7 +4286,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 49,
-          "playing": 3229
+          "playing": 3207
         }
       ]
     },
@@ -4289,7 +4298,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 51,
-          "playing": 74
+          "playing": 56
         }
       ]
     },
@@ -4301,7 +4310,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 52,
-          "playing": 3865
+          "playing": 4034
         }
       ]
     },
@@ -4313,7 +4322,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 53,
-          "playing": 1250
+          "playing": 1195
         }
       ]
     },
@@ -4325,7 +4334,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 54,
-          "playing": 692
+          "playing": 561
         }
       ]
     },
@@ -4337,7 +4346,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 55,
-          "playing": 558
+          "playing": 465
         }
       ]
     },
@@ -4349,7 +4358,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 57,
-          "playing": 1995
+          "playing": 1896
         }
       ]
     },
@@ -4361,7 +4370,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 58,
-          "playing": 4376
+          "playing": 4214
         }
       ]
     },
@@ -4373,7 +4382,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 60,
-          "playing": 419
+          "playing": 337
         }
       ]
     },
@@ -4385,7 +4394,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 63,
-          "playing": 5738
+          "playing": 5744
         }
       ]
     },
@@ -4397,7 +4406,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 64,
-          "playing": 111
+          "playing": 99
         }
       ]
     },
@@ -4409,7 +4418,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 65,
-          "playing": 13344
+          "playing": 13569
         }
       ]
     },
@@ -4421,7 +4430,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 66,
-          "playing": 1384
+          "playing": 1449
         }
       ]
     },
@@ -4433,7 +4442,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 67,
-          "playing": 5327
+          "playing": 5614
         }
       ]
     },
@@ -4445,7 +4454,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 68,
-          "playing": 2585
+          "playing": 2376
         }
       ]
     },
@@ -4457,7 +4466,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 69,
-          "playing": 269
+          "playing": 228
         }
       ]
     },
@@ -4469,7 +4478,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 70,
-          "playing": 433
+          "playing": 411
         }
       ]
     },
@@ -4481,7 +4490,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 71,
-          "playing": 201
+          "playing": 168
         }
       ]
     },
@@ -4493,7 +4502,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 73,
-          "playing": 2283
+          "playing": 2244
         }
       ]
     },
@@ -4505,7 +4514,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 74,
-          "playing": 871
+          "playing": 792
         }
       ]
     },
@@ -4517,7 +4526,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 75,
-          "playing": 610
+          "playing": 607
         }
       ]
     },
@@ -4529,7 +4538,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 76,
-          "playing": 130
+          "playing": 98
         }
       ]
     },
@@ -4541,7 +4550,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 78,
-          "playing": 609
+          "playing": 542
         }
       ]
     },
@@ -4553,7 +4562,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 79,
-          "playing": 294
+          "playing": 267
         }
       ]
     },
@@ -4565,7 +4574,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 80,
-          "playing": 3930
+          "playing": 3960
         }
       ]
     },
@@ -4577,7 +4586,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 81,
-          "playing": 3985
+          "playing": 3833
         }
       ]
     },
@@ -4589,7 +4598,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 82,
-          "playing": 254
+          "playing": 223
         }
       ]
     },
@@ -4601,7 +4610,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 83,
-          "playing": 501
+          "playing": 433
         }
       ]
     },
@@ -4613,7 +4622,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 84,
-          "playing": 407
+          "playing": 381
         }
       ]
     },
@@ -4625,7 +4634,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 85,
-          "playing": 10415
+          "playing": 10343
         }
       ]
     },
@@ -4637,7 +4646,19 @@
         {
           "source": "explore:top-revisited",
           "rank": 87,
-          "playing": 1890
+          "playing": 1868
+        }
+      ]
+    },
+    {
+      "universe_id": "4342047058",
+      "name": "[UPDATE] Guts & Blackpowder",
+      "root_place_id": "12334109280",
+      "sources": [
+        {
+          "source": "explore:top-revisited",
+          "rank": 88,
+          "playing": 15805
         }
       ]
     },
@@ -4649,7 +4670,7 @@
         {
           "source": "explore:top-revisited",
           "rank": 89,
-          "playing": 458
+          "playing": 457
         }
       ]
     }
