@@ -1,5 +1,5 @@
-// Hourly trigger for the snapshot workflow. GitHub's own schedule ran it only 1-3 times a day in
-// late 2026, so a Cloudflare cron calls workflow_dispatch instead. No public route: scheduled only.
+// Daily trigger for the snapshot workflow (hourly until 2027-01-02). GitHub's own schedule was
+// unreliable in late 2026, so a Cloudflare cron calls workflow_dispatch instead. No public route: scheduled only.
 
 const API = "https://api.github.com";
 

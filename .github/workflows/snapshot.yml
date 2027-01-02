@@ -2,9 +2,9 @@ name: snapshot
 
 on:
   schedule:
-    # Hourly runs come from the Cloudflare Worker in worker/ (workflow_dispatch at :17).
+    # The daily run comes from the Cloudflare Worker in worker/ (workflow_dispatch at 01:17 UTC).
     # This GitHub schedule is only a fallback in case the Worker or its token stops working.
-    - cron: "47 */6 * * *"
+    - cron: "47 13 * * *"
   workflow_dispatch:
 
 permissions:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Choose which universe IDs get the hourly snapshot.
+"""Choose which universe IDs get the daily snapshot.
 
 Tracked = (IDs on today's charts + IDs tracked before) minus excluded IDs,
 keeping only games whose latest snapshot says they were created within
